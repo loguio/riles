@@ -1,6 +1,6 @@
 # 🚀 Playbook Marketing, Nom de Domaine & Validation Pré-Lancement
 
-Ce document centralise la stratégie de mise sur le marché (Go-To-Market) avant la sortie officielle de l'application sur l'App Store / Google Play, autour du projet indépendant [`landing-riles/`](./landing-riles).
+Ce document centralise la stratégie de mise sur le marché (Go-To-Market) avant la sortie officielle de l'application sur l'App Store / Google Play, autour du projet indépendant [`landing-riles/`](../../landing-riles).
 
 ---
 
@@ -43,7 +43,7 @@ Il faut impérativement accoler un **mot-clé métier** dans le domaine pour aid
 
 ## 🛠️ 2. Déploiement sur Netlify & Branchement des Outils Externes (10 min)
 
-Le dossier [`landing-riles/`](./landing-riles) est **100 % statique et autonome** (zéro dépendance à `back-riles`).
+Le dossier [`landing-riles/`](../../landing-riles) est **100 % statique et autonome** (zéro dépendance à `back-riles`).
 
 ### Étape 2.1 — Déployer sur Netlify (2 minutes)
 
@@ -59,13 +59,13 @@ Le dossier [`landing-riles/`](./landing-riles) est **100 % statique et autonome*
 
 1. Crée un compte gratuit sur [clarity.microsoft.com](https://clarity.microsoft.com) et crée un projet.
 2. Copie ton `Project ID` (une chaîne courte comme `lz9x8abcd`).
-3. Colle-le dans [`landing-riles/js/config.js`](./landing-riles/js/config.js) à la ligne `CLARITY_PROJECT_ID: "ton_id"`.
+3. Colle-le dans [`landing-riles/js/app.js`](../../landing-riles/js/app.js) (objet de configuration en haut du fichier) à la ligne `CLARITY_PROJECT_ID: "ton_id"`.
 4. **Ce que tu verras :** La carte thermique de ta page et les **vidéos en replay** de chaque visiteur qui teste le simulateur !
 
 ### Étape 2.3 — Activer PostHog ou Google Analytics 4 (Entonnoir de clics — 4 minutes)
 
 1. Crée un compte gratuit sur [eu.posthog.com](https://eu.posthog.com) (hébergé en Europe, RGPD friendly).
-2. Colle ta clé `phc_...` dans [`landing-riles/js/config.js`](./landing-riles/js/config.js) (`POSTHOG_API_KEY`).
+2. Colle ta clé `phc_...` dans [`landing-riles/js/app.js`](../../landing-riles/js/app.js) (objet de configuration en haut du fichier) (`POSTHOG_API_KEY`).
 3. Tous les événements de l'entonnoir remontent déjà automatiquement :
    - `landing_page_viewed` (Ouverture de la page + `angle` + `utm_source`)
    - `simulator_goal_changed` (Choix `10k`, `semi` ou `marathon`)
@@ -78,7 +78,7 @@ Le dossier [`landing-riles/`](./landing-riles) est **100 % statique et autonome*
 
 ## 🧪 3. Les 3 Liens d'A/B Test (Comment tester tes angles marketing)
 
-La page [`landing-riles/index.html`](./landing-riles/index.html) change automatiquement son titre principal et sa promesse selon le paramètre `?angle=` dans l'URL :
+La page [`landing-riles/index.html`](../../landing-riles/index.html) change automatiquement son titre principal et sa promesse selon le paramètre `?angle=` dans l'URL :
 
 | Angle testé | URL à partager | Ce que le visiteur lit en arrivant |
 | :--- | :--- | :--- |

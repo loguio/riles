@@ -39,16 +39,19 @@ d'environnement, migrations, tests).
 
 ## Documentation
 
+Toute la documentation est regroupée dans [`docs/`](./docs/) (voir l'index [`docs/README.md`](./docs/README.md)).
+
 | Document | Contenu |
 | --- | --- |
-| [`ROADMAP.md`](./ROADMAP.md) | Feuille de route et suivi des phases |
-| [`Cahier des Charges - Application Coach Sportif IA Adaptatif.md`](./Cahier%20des%20Charges%20-%20Application%20Coach%20Sportif%20IA%20Adaptatif.md) | Spécification produit initiale |
-| [`cahier des charges suite.md`](./cahier%20des%20charges%20suite.md) | Compléments de spécification (communauté, monétisation) |
-| [`DataLake.md`](./DataLake.md) | Data lake d'entraînement (anonymisation, exports) |
-| [`SCALE_READINESS.md`](./SCALE_READINESS.md) | Objectif 10 000 utilisateurs (charge, coûts, SLO) |
-| [`TESTING.md`](./TESTING.md) | Stratégie de tests |
-| [`MARKETING_PLAYBOOK.md`](./MARKETING_PLAYBOOK.md) | Acquisition, domaine, analytics |
-| [`ORCHESTRATION.md`](./ORCHESTRATION.md) | Journal d'orchestration (Phase 5B) |
+| [`docs/ROADMAP.md`](./docs/ROADMAP.md) | Feuille de route et suivi des phases |
+| [`docs/specs/cahier-des-charges.md`](./docs/specs/cahier-des-charges.md) | Spécification produit initiale |
+| [`docs/specs/cahier-des-charges-suite.md`](./docs/specs/cahier-des-charges-suite.md) | Compléments de spécification (communauté, monétisation) |
+| [`docs/architecture/datalake.md`](./docs/architecture/datalake.md) | Data lake d'entraînement (anonymisation, exports) |
+| [`docs/architecture/scale-readiness.md`](./docs/architecture/scale-readiness.md) | Objectif 10 000 utilisateurs (charge, coûts, SLO) |
+| [`docs/marketing/playbook.md`](./docs/marketing/playbook.md) | Acquisition, domaine, analytics |
+| [`docs/marketing/benchmark-concurrents.md`](./docs/marketing/benchmark-concurrents.md) | Analyse concurrentielle |
+| [`docs/operations/testing.md`](./docs/operations/testing.md) | Stratégie de tests |
+| [`docs/operations/orchestration.md`](./docs/operations/orchestration.md) | Journal d'orchestration (Phase 5B) |
 
 ## Intégration continue
 

@@ -1,4 +1,5 @@
 # BENCHMARK & ANALYSE CONCURRENTIELLE : NOUVEAUX ACTEURS (2026)
+
 *Document d'analyse stratégique pour Riles (Coach IA expert route & trail, adaptation rapide, chat conversationnel et interface simple).*
 
 ---
@@ -7,10 +8,10 @@
 
 | Concurrent | Positionnement clé | Forces majeures | Points faibles / Écueils à éviter |
 | :--- | :--- | :--- | :--- |
-| **Kairn** | Préparation physique + **mentale** pour la course (route & trail) | • Approche holistique (corps et esprit : gestion du stress, visualisation, profils psychologiques)<br>• Analyse détaillée des profils de course trail (dénivelé, ravitos)<br>• Assistant conversationnel « Kai » (texte / voix) et synchro calendrier. | • L'approche « préparation mentale poussée » peut alourdir l'onboarding et l'UX quotidienne si le coureur cherche juste à courir et s'ajuster.<br>• Moins axé sur la pure négociation instantanée du planning d'entraînement. |
-| **Kilva.run (Kili.Run)** | Copilote trail et stratégie de course | • Analyse ultra-poussée des fichiers GPX (pente ajustée / GAP, profils de dénivelé, gestion de course et ravitaillements en course)<br>• Visualisation de l'effort par portion. | • Très orienté « course/stratégie de jour J » ou outil d'analyse GPX, moins un coach du quotidien qui rééquilibre la vie pro/perso au jour le jour. |
-| **RestoreTrain** | Coach IA conversationnel d'endurance (multisport) | • Planification et génération de séances sur-mesure par chat sans bibliothèque figée.<br>• Intégration poussée des métriques de récupération (sommeil, HRV) et envoi de séances sur compteurs/montres. | • Interface axée sur la data brute / puissance, ergonomie parfois austère. |
-| **Kotcha** (kotcha.run) | Coach IA route & trail co-construit avec Eliud Kipchoge et Kilian Jornet | • Plans adaptatifs 5K→marathon et trail jusqu'à 100 miles<br>• Méthodes des champions (récupération, entraînement structuré)<br>• Débriefs de run, sync Garmin, adaptation hebdo au niveau réel | • La notoriété des champions (Kipchoge/Jornet) est un atout marketing énorme — difficile à égaler en crédibilité de marque.<br>• Risque de dépendance marketing aux ambassadeurs plutôt qu'à la qualité produit. |
+| **Kairn** | Préparation physique + **mentale** pour la course (route & trail) | Approche holistique (corps et esprit : gestion du stress, visualisation, profils psychologiques) ; analyse détaillée des profils de course trail (dénivelé, ravitos) ; assistant conversationnel « Kai » (texte / voix) et synchro calendrier. | L'approche « préparation mentale poussée » peut alourdir l'onboarding et l'UX quotidienne si le coureur cherche juste à courir et s'ajuster ; moins axé sur la pure négociation instantanée du planning d'entraînement. |
+| **Kilva.run (Kili.Run)** | Copilote trail et stratégie de course | Analyse ultra-poussée des fichiers GPX (pente ajustée / GAP, profils de dénivelé, gestion de course et ravitaillements en course) ; visualisation de l'effort par portion. | Très orienté « course/stratégie de jour J » ou outil d'analyse GPX, moins un coach du quotidien qui rééquilibre la vie pro/perso au jour le jour. |
+| **RestoreTrain** | Coach IA conversationnel d'endurance (multisport) | Planification et génération de séances sur-mesure par chat sans bibliothèque figée ; intégration poussée des métriques de récupération (sommeil, HRV) et envoi de séances sur compteurs/montres. | Interface axée sur la data brute / puissance, ergonomie parfois austère. |
+| **Kotcha** (kotcha.run) | Coach IA route & trail co-construit avec Eliud Kipchoge et Kilian Jornet | Plans adaptatifs 5K→marathon et trail jusqu'à 100 miles ; méthodes des champions (récupération, entraînement structuré) ; débriefs de run, sync Garmin, adaptation hebdo au niveau réel. | La notoriété des champions (Kipchoge/Jornet) est un atout marketing énorme — difficile à égaler en crédibilité de marque ; risque de dépendance marketing aux ambassadeurs plutôt qu'à la qualité produit. |
 
 ---
 

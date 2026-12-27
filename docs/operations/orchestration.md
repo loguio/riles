@@ -2,7 +2,7 @@
 
 Working plan and review log for the Phase 5B orchestration (Running Clubs backend,
 viral story sharing, subscription soft-paywall). Source of truth for scope is
-[`ROADMAP.md`](./ROADMAP.md) (Phase 5B, lines 116-128); this file is the working
+[`ROADMAP.md`](../ROADMAP.md) (Phase 5B, lines 116-128); this file is the working
 scratchpad, `ROADMAP.md` stays the product spec of record.
 
 **Status: COMPLETE & MERGED** — 4 iterations, 3 apps, all merged to `master`.

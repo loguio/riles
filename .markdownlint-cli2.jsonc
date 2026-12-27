@@ -9,6 +9,6 @@
     "MD029": false, // ordered-list numbering: the backlog numbers continuously (11..20)
     "MD060": false  // table column style
   },
-  "globs": ["*.md"], // root-level spec docs; submodules lint in their own CI
+  "globs": ["*.md", "docs/**/*.md"], // root-level docs + docs/; submodules lint in their own CI
   "ignore": ["node_modules", "back-riles", "front-riles", "landing-riles", "maquettes"]
 }
