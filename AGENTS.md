@@ -3,6 +3,10 @@
 Instructions for agents working in this meta-repository and its submodules
 (`front-riles`, `back-riles`, `landing-riles`).
 
+## Règle de commit & push systématique
+
+- À la fin de chaque tâche / prompt résolu, effectuer systématiquement un `git add`, `git commit` et `git push` sur les sous-dossiers concernés (`front-riles`, `back-riles`, `landing-riles`) ainsi que sur le dépôt principal (`riles`), afin de ne jamais laisser de code non versionné ou non poussé.
+
 ## Never leave a red CI
 
 Every push must end with a green GitHub Actions run. Do not report a push as
