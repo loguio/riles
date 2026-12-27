@@ -35,3 +35,41 @@ Prettier `format:check` reports false CRLF failures on a Windows checkout while
 CI (Linux, LF) passes. Treat CI as the source of truth, but run
 `npx prettier --write <changed files>` before pushing so the committed bytes are
 LF-clean.
+
+## UI verification via Playwright MCP (mobile headless)
+
+After every UI or logic change, run the check through the `playwright` MCP server
+(`@playwright/mcp`), configured with headless Chromium, a 390x844 mobile viewport,
+in-memory profile and no captures or traces written to disk:
+
+1. Open the app in mobile web view (390x844) and inspect the page with
+   `browser_snapshot` (inline result).
+2. Check console errors (`browser_console_messages`).
+3. Check failed network requests with 4xx/5xx status (`browser_network_requests`).
+4. Check for horizontal overflow via `browser_evaluate`
+   (`document.documentElement.scrollWidth <= window.innerWidth`).
+5. Fix any issue found, then re-run the verification.
+6. Leave no screenshot, trace, video or snapshot file on disk: never call
+   `browser_take_screenshot`, `browser_start_tracing` or any recording tool.
+7. Always close the browser after each verification with `browser_close`.
+
+## Dev servers: single, session-attached, never detached
+
+To avoid orphaned watchers filling up swap:
+
+- Before starting a dev server, check whether one is already listening and reuse
+  it: `ss -ltnp` and `pgrep -af 'nest start --watch|expo start|metro|vite'`.
+- Never launch a dev server with `nohup`, `&`, `setsid` or `disown`
+  (e.g. `nohup npm run start:dev ... &`). Start **one** server at a time in a
+  shell tracked by the OpenCode session, in the foreground when possible.
+- Explicitly stop the server and all its children when done (kill its process
+  group), then confirm with `pgrep -af ...` that no `nest start --watch`,
+  `expo start` or `metro` process remains.
+- Do not re-run `npm run start:dev` or `npm run web` "just to check" while a
+  server is already listening; never stack watchers.
+- After a Playwright MCP check, call `browser_close` before stopping the server.
+- For an intentional detached launch over SSH (testing from a phone), use
+  `~/.local/bin/riles-dev back` or `~/.local/bin/riles-dev web`: a single
+  pidfile-tracked instance, exposed on the LAN (`--host lan` for web), with
+  `riles-dev status` and `riles-dev stop` to inspect/stop it. Never start a
+  second server alongside it.

@@ -105,7 +105,7 @@
 - [x] **2. Simulateur Web Interactif Sans Compte (`Suite Sect. 4`)** :
   - Simulateur 7 jours en temps réel sur 3 objectifs (`10 km`, `Semi-Marathon`, `Marathon`) et 4 scénarios d'imprévus (*« Que 30 min ce soir »*, *« Nuit de 5h / Jambes lourdes »*, *« Mollet tendu »*, *« Impossible de courir le jeudi »*).
 - [x] **3. Tunnel « Fake Door » en 2 Temps & Outils Analytics Externes** :
-  - **Temps 1** : Capture d'email Bêta + qualification du concurrent utilisé (*Campus, Runna, Garmin, Kiprun, PDF, Aucun*) via **Netlify Forms** (`riles-beta-waitlist`) et/ou Webhook externe ([`config.js`](./landing-riles/js/config.js)).
+  - **Temps 1** : Capture d'email Bêta + qualification du concurrent utilisé (*Campus, Runna, Garmin, Kiprun, PDF, Kairn, Kilva.run, RestoreTrain, Kotcha, Aucun*) via **Netlify Forms** (`riles-beta-waitlist`) et/ou Webhook externe ([`config.js`](./landing-riles/js/config.js)).
   - **Temps 2** : Test d'intention d'achat réel (*Offre Membre Fondateur -50% à 49 €/an — 0 € aujourd'hui*, formulaire `riles-founder-intent`) + lien de parrainage coupe-file.
   - Intégration native de **Microsoft Clarity** (Heatmaps & Session Replay), **PostHog** et **Google Analytics 4** pour traquer tout l'entonnoir de clics.
 - [x] **4. Playbook Marketing, Challenge Nom de Domaine & Kit d'Acquisition ([`MARKETING_PLAYBOOK.md`](./MARKETING_PLAYBOOK.md))** :
@@ -133,6 +133,6 @@
 
 > **Pourquoi en P2 (Hors périmètre MVP) ?** Ces chantiers nécessitent des validations constructeurs ou du développement embarqué spécifique (WatchOS, Garmin Connect IQ) qui ne doivent pas retarder la sortie du MVP mobile.
 
-- [ ] **Connecteurs Directs Constructeurs (Garmin Health API B2B, Coros, Polar)** : Ingestion native directe des fichiers `.FIT` sans passer par le relais Strava.
+- **Nouveaux Acteurs (Kairn, Kilva.run, RestoreTrain, Kotcha)** : Analyse détaillée des fonctionnalités de préparation mentale, d'analyse GPX/GAP (trail) et de négociation conversationnelle sans friction (voir [BENCHMARK_CONCURRENTS.md](./BENCHMARK_CONCURRENTS.md)).
 - [ ] **Applications Compagnons Montres (WatchOS / Garmin IQ / WearOS)** : Affichage de la séance structurée au poignet et saisie rapide du RPE dès l'arrêt du GPS.
 - [ ] **Connecteur Audio Smart Glasses (Meta Ray-Ban)** : Flux audio pour les consignes d'allure et le coaching vocal contextuel en course.

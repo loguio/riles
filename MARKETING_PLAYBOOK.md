@@ -71,7 +71,7 @@ Le dossier [`landing-riles/`](./landing-riles) est **100 % statique et autonome*
    - `simulator_goal_changed` (Choix `10k`, `semi` ou `marathon`)
    - `simulator_scenario_tested` (Clic sur un imprévu : `late_work_30m`, `bad_sleep`, `sore_calf`, `no_thursday`)
    - `fake_door_clicked` (**Le clic clé** sur « Générer mon vrai plan sur-mesure »)
-   - `waitlist_lead_submitted` (Email laissé + quelle app concurrente il utilise)
+   - `waitlist_lead_submitted` (Email laissé + quelle app concurrente il utilise + concurrents analysés : Kairn, Kilva.run, RestoreTrain, Kotcha)
    - `founder_offer_50_claimed` (**Preuve d'intention d'achat** sur l'offre à 49 €/an)
 
 ---
